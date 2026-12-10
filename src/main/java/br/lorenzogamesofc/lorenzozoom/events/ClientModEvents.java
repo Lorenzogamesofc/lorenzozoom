@@ -9,8 +9,7 @@ import net.minecraftforge.eventbus.api.listener.SubscribeEvent;
 
 @Mod.EventBusSubscriber(
     modid = "lorenzozoom",
-    value = Dist.CLIENT,
-    bus = Mod.EventBusSubscriber.Bus.MOD
+    value = Dist.CLIENT
 )
 public class ClientModEvents {
     @SubscribeEvent

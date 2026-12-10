@@ -7,6 +7,7 @@ import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.listener.SubscribeEvent;
+import net.minecraftforge.client.event.ViewportEvent;
 
 @Mod.EventBusSubscriber(
     modid = "lorenzozoom",
@@ -18,6 +19,13 @@ public class ClientEvents {
     public static void onClientTick(TickEvent.ClientTickEvent.Post event) {
         while (ZoomKeyMappings.ZOOM_KEY.consumeClick()) {
             ZoomController.toggleZoom();
+        }
+    }
+
+    @SubscribeEvent
+    public static void onComputeFov(ViewportEvent.ComputeFov event) {
+        if (ZoomController.isZoomEnabled()) {
+            event.setFOV(event.getFOV() * 0.25F);
         }
     }
 }
