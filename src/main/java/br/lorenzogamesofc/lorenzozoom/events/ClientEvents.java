@@ -20,12 +20,11 @@ public class ClientEvents {
         while (ZoomKeyMappings.ZOOM_KEY.consumeClick()) {
             ZoomController.toggleZoom();
         }
+        ZoomController.updateZoom();
     }
 
     @SubscribeEvent
     public static void onComputeFov(ViewportEvent.ComputeFov event) {
-        if (ZoomController.isZoomEnabled()) {
-            event.setFOV(event.getFOV() * 0.25F);
-        }
+        event.setFOV(event.getFOV() * ZoomController.getZoomLevel());
     }
 }
