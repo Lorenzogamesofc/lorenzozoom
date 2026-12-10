@@ -5,8 +5,9 @@ import net.minecraftforge.api.distmarker.Dist;
 
 @Mod.EventBusSubscriber(
     modid = "lorenzozoom",
-    value = Dist.CLIENT
+    value = Dist.CLIENT,
+    bus = Mod.EventBusSubscriber.Bus.FORGE
 )
 public class ClientEvents {
-    
+
 }
