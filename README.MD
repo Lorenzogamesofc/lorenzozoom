@@ -1,7 +1,5 @@
-#Lorenzo zoom
+# Lorenzo Zoom
 
-##A recriation of minecraft mod: Just Zoom
+A recreation of the Minecraft mod [Just Zoom](https://github.com/Keksuccino/JustZoom/tree/main).
 
-##Just Zoom repository: https://github.com/Keksuccino/JustZoom/tree/main
-
-##Created by lorenzogamesofc
+Created by **lorenzogamesofc**.
