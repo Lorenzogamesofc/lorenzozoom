@@ -5,7 +5,7 @@
 modLoader="javafml"
 loaderVersion="[66,)"
 license="All Rights Reserved"
-#issueTrackerURL="https://github.com/MyOrganization/MyMod/" #optional
+#issueTrackerURL="https://github.com/Lorenzogamesofc/lorenzozoom/" #optional
 #clientSideOnly=true #optional, default=false
 
 [[mods]]
@@ -19,7 +19,7 @@ displayName="Lorenzo Zoom"
 authors="lorenzogamesofc" #optional
 #displayTest="MATCH_VERSION" #optional, default=MATCH_VERSION when not clientSideOnly, else IGNORE_ALL_VERSION
 
-description='''A recriation of minecraft mod: Just Zoom'''
+description='''Uma recriação brasileira do Just Zoom'''
 
 [[dependencies.lorenzozoom]] #recommended
     modId="forge"
