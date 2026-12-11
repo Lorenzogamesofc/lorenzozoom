@@ -8,6 +8,7 @@ import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.eventbus.api.listener.SubscribeEvent;
 import net.minecraftforge.client.event.ViewportEvent;
+import net.minecraftforge.client.event.InputEvent;
 
 @Mod.EventBusSubscriber(
     modid = "lorenzozoom",
@@ -26,5 +27,15 @@ public class ClientEvents {
     public static void onComputeFov(ViewportEvent.ComputeFov event) {
         ZoomController.updateZoom();
         event.setFOV(event.getFOV() * ZoomController.getZoomLevel());
+    }
+
+    @SubscribeEvent
+    public static boolean onMouseScroll(InputEvent.MouseScrollingEvent event) {
+        if (!ZoomController.isZoomEnabled()) {
+            return false;
+        }
+
+        ZoomController.adjustZoom(event.getDeltaY());
+        return true;
     }
 }
